@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Ilhas do Poder: Aventura Elemental",
+  "description": "Um jogo de aventura em mundo aberto com construção, criaturas mágicas e poderes elementais em um vibrante arquipélago flutuante.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
